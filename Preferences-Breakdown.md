@@ -8,12 +8,12 @@ Breakdown of each file:
 
 **Common.h** - a header file that contains the appropriate headers, definitions, and other information pertaining to the tweaks preferences. 
 
-**iKARootListController .h** - a header file that contains the appropriate headers, definitions, and other information pertaining to the tweaks preferences. 
+**iKARootListController.h** - a header file that contains the appropriate headers, definitions, and other information pertaining to the tweaks preferences. 
 
-**iKARootListController.m ** - This is file is important we will be coding all if not most of our preferences in this file. on tvOS this file is more critical than what it is on iOS. More info on that later.
+**iKARootListController.m** - This is file is important we will be coding all if not most of our preferences in this file. on tvOS this file is more critical than what it is on iOS. More info on that later.
 
-** Info.plist ** An XML document = In Resources there is one important plist. That just tells the tweak what class the binary is to load from. 
+**Info.plist** An XML document = In Resources there is one important plist. That just tells the tweak what class the binary is to load from. 
 
-** HideMyDockTV.png ** an image file. basically our header and preferences icon.
+**HideMyDockTV.png** an image file. basically our header and preferences icon.
 
-** HideMyDockTV.plist ** - Normally on iOS this file is used but on tvOS it serves no actual purpose.
+**HideMyDockTV.plist** - Normally on iOS this file is used but on tvOS it serves no actual purpose.
