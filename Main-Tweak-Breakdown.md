@@ -1,4 +1,4 @@
-# **This is how the tweak works**
+# **This is the file structure of the tweak **
 
 Breakdown of each file:
 
